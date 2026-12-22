@@ -53,7 +53,7 @@ jmespath==1.1.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 markdown-it-py==4.2.0
-mcp==2.1.1
+mcp==2.2.0
 mcp-types==2.1.1
 mdurl==0.1.2
 multidict==6.9.1
