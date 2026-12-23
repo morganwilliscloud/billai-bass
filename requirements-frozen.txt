@@ -89,7 +89,7 @@ requests-oauthlib==2.0.0
 rich==15.0.0
 rpds-py==2026.9.1
 s3transfer==0.19.2
-setuptools==80.10.2
+setuptools==84.1.0
 six==1.17.0
 smithy-aws-core==0.11.0
 smithy-aws-event-stream==0.3.0
